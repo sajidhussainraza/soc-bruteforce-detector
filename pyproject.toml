@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "soc-bruteforce-detector"
+version = "1.0.0"
+description = "Detect brute force and password spraying in authentication logs with sliding windows, and flag success after failures."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Cyber Legends", email = "info@cyberlegends.org"}]
+keywords = ["soc", "brute-force", "password-spray", "authentication", "mitre"]
+
+[project.scripts]
+soc-bruteforce-detector = "soc_bruteforce_detector.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
