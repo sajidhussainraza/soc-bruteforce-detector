@@ -1,0 +1,85 @@
+{
+  "window_minutes": 10,
+  "user_threshold": 5,
+  "spray_threshold": 4,
+  "events": [
+    {
+      "timestamp": "2026-12-24T09:00:00",
+      "user": "admin",
+      "ip": "185.220.1.5",
+      "success": false
+    },
+    {
+      "timestamp": "2026-12-24T09:01:00",
+      "user": "admin",
+      "ip": "185.220.1.5",
+      "success": false
+    },
+    {
+      "timestamp": "2026-12-24T09:02:00",
+      "user": "admin",
+      "ip": "185.220.1.5",
+      "success": false
+    },
+    {
+      "timestamp": "2026-12-24T09:03:00",
+      "user": "admin",
+      "ip": "185.220.1.5",
+      "success": false
+    },
+    {
+      "timestamp": "2026-12-24T09:04:00",
+      "user": "admin",
+      "ip": "185.220.1.5",
+      "success": false
+    },
+    {
+      "timestamp": "2026-12-24T09:05:00",
+      "user": "admin",
+      "ip": "185.220.1.5",
+      "success": false
+    },
+    {
+      "timestamp": "2026-12-24T09:06:00",
+      "user": "admin",
+      "ip": "185.220.1.5",
+      "success": false
+    },
+    {
+      "timestamp": "2026-12-24T09:08:00",
+      "user": "admin",
+      "ip": "185.220.1.5",
+      "success": true
+    },
+    {
+      "timestamp": "2026-12-24T10:00:00",
+      "user": "alice",
+      "ip": "45.155.2.9",
+      "success": false
+    },
+    {
+      "timestamp": "2026-12-24T10:01:00",
+      "user": "bob",
+      "ip": "45.155.2.9",
+      "success": false
+    },
+    {
+      "timestamp": "2026-12-24T10:02:00",
+      "user": "carol",
+      "ip": "45.155.2.9",
+      "success": false
+    },
+    {
+      "timestamp": "2026-12-24T10:03:00",
+      "user": "dave",
+      "ip": "45.155.2.9",
+      "success": false
+    },
+    {
+      "timestamp": "2026-12-24T11:00:00",
+      "user": "alice",
+      "ip": "10.0.0.5",
+      "success": true
+    }
+  ]
+}
